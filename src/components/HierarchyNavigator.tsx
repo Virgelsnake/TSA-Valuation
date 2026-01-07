@@ -603,7 +603,7 @@ export const HierarchyNavigator = () => {
                                             fontWeight: 500
                                         }}
                                     >
-                                        Neil
+                                        Demo
                                     </Typography>
                                 </Box>
                             </Box>

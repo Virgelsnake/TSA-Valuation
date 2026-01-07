@@ -993,6 +993,18 @@ export const TileGrid = ({
                     </Paper>
                 </Grid>
             )}
+            {/* Hidden file input for image upload */}
+            <input
+                type="file"
+                ref={fileInputRef}
+                style={{ display: 'none' }}
+                accept="image/jpeg,image/png,image/gif,image/webp,image/heic,image/heif"
+                onChange={(e) => {
+                    if (activeAssetId) {
+                        handleFileSelect(e, activeAssetId);
+                    }
+                }}
+            />
         </Grid>
     );
 };
